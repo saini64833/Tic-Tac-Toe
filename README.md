@@ -61,6 +61,7 @@ tic-tac-toe-game/
 ## Browser Compatibility
 
 This game works in all modern browsers that support:
+
 - HTML5
 - CSS3
 - ES6 JavaScript
@@ -68,6 +69,7 @@ This game works in all modern browsers that support:
 ## Future Enhancements
 
 Potential improvements could include:
+
 - Single player mode with AI opponent
 - Score tracking across multiple games
 - Player name input
